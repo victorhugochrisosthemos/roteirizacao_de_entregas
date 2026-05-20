@@ -2,7 +2,7 @@
 """
 nsga3_2opt.py
 
-NSGA-III simplificado com 2-opt para VRP verde de um único veículo.
+NSGA-III com 2-opt para VRP verde de um único veículo.
 
 Esta versão foi ajustada para que os parâmetros sejam passados explicitamente por quem usa o algoritmo:
 
